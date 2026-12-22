@@ -1,0 +1,22 @@
+{
+  "title": "Reproducibility repository for \"Piecewise-smooth Bayesian inversion with Gaussian process and hierarchical edge-preserving priors\"",
+  "upload_type": "software",
+  "description": "<p>Code and stored results to reproduce the numerical tests of the article \"Piecewise-smooth Bayesian inversion with Gaussian process and hierarchical edge-preserving priors\" by Jan Glaubitz: MAP estimation by block coordinate descent (iterative alternating sequential algorithm) and Gibbs sampling for a prior that is the sum of a Gaussian process and a hierarchical conditionally Gaussian jump part, for signal deblurring and limited-angle computed tomography. See README.md for how to run the experiments.</p>",
+  "creators": [
+    {
+      "name": "Glaubitz, Jan",
+      "affiliation": "Linköping University",
+      "orcid": "0000-0002-3434-5563"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Bayesian inverse problems",
+    "Gaussian processes",
+    "hierarchical edge-preserving priors",
+    "iterative alternating sequential algorithm",
+    "Gibbs sampling",
+    "uncertainty quantification"
+  ]
+}
