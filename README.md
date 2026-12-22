@@ -14,7 +14,19 @@ article
 }
 ```
 
-If you find these results useful, please cite the article mentioned above.
+If you find these results useful, please cite the article mentioned above. If you
+use the implementations provided here, please **also** cite this repository as
+```bibtex
+@misc{glaubitz2026piecewiseRepro,
+  title={Reproducibility repository for
+         "{P}iecewise-smooth {B}ayesian inversion with {G}aussian process and
+         hierarchical edge-preserving priors"},
+  author={Glaubitz, Jan},
+  year={2026},
+  howpublished={\url{https://github.com/jglaubitz/2027-piecewiseSmoothPriors-code}},
+  doi={TODO}
+}
+```
 
 ![Deblurring test: GP prior, hierarchical prior, and the proposed prior](reference/deblurring_teaser.png)
 
