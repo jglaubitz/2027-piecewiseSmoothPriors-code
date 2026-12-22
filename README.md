@@ -1,7 +1,7 @@
 # Piecewise-smooth Bayesian inversion with Gaussian process and hierarchical edge-preserving priors
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-success.svg)](https://opensource.org/licenses/MIT)
-[![DOI](https://zenodo.org/badge/1507159430.svg)](https://zenodo.org/badge/latestdoi/1507159430)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25538870.svg)](https://doi.org/10.5281/zenodo.25538870)
 
 This repository contains code to reproduce the results presented in the
 article
@@ -24,7 +24,7 @@ use the implementations provided here, please **also** cite this repository as
   author={Glaubitz, Jan},
   year={2026},
   howpublished={\url{https://github.com/jglaubitz/2027-piecewiseSmoothPriors-code}},
-  doi={TODO}
+  doi={10.5281/zenodo.25538870}
 }
 ```
 
