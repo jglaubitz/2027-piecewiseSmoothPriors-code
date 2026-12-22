@@ -1,0 +1,5 @@
+# Section 7.2 and Figure 7 (bottom): Gibbs sampler for the model of Horst et al., four chains of 60000 sweeps (resumable).
+$PY code/run_ct_horst.py $OUT/chains/h chain 0 60000
+$PY code/run_ct_horst.py $OUT/chains/h chain 1 60000
+$PY code/run_ct_horst.py $OUT/chains/h chain 2 60000
+$PY code/run_ct_horst.py $OUT/chains/h chain 3 60000

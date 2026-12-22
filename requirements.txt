@@ -1,0 +1,7 @@
+# Environments in which the results of the paper were computed:
+#   cluster:  Python 3.13.5, numpy 2.5.5, scipy 1.18.1, matplotlib 3.11.2, PyWavelets 1.10.0
+#   laptop:   Python 3.10.12, numpy 2.2.6, scipy 1.15.3, PyWavelets 1.8.0
+numpy>=2.2
+scipy>=1.15
+matplotlib>=3.10
+PyWavelets>=1.8

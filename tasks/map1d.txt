@@ -1,0 +1,9 @@
+# Table 1, Figures 1, 3, 4 (deblurring test, MAP estimates). One command per line.
+$PY code/run_deblurring.py $OUT/deblurring oracle 0
+$PY code/run_deblurring.py $OUT/deblurring oracle 1
+$PY code/run_deblurring.py $OUT/deblurring oracle 2
+$PY code/run_deblurring.py $OUT/deblurring oracle 3
+$PY code/run_deblurring.py $OUT/deblurring oracle 4
+$PY code/run_deblurring.py $OUT/deblurring compare 128
+$PY code/run_deblurring.py $OUT/deblurring compare 64
+$PY code/run_deblurring.py $OUT/deblurring compare 32

@@ -1,0 +1,71 @@
+# Section 7.2, MAP estimates (limited-angle CT): factor a = 0.5 (paper), 0.3, 0.9, 0 of the smooth variation, 10 noise realizations each; then the sensitivity to N_E (base: N_E = 300).
+$PY code/run_ct.py $OUT/ct/ct one 0 amp=0.5 && $PY code/run_ct.py $OUT/ct/ct gp 0 amp=0.5
+$PY code/run_ct.py $OUT/ct/ct one 1 amp=0.5 && $PY code/run_ct.py $OUT/ct/ct gp 1 amp=0.5
+$PY code/run_ct.py $OUT/ct/ct one 2 amp=0.5 && $PY code/run_ct.py $OUT/ct/ct gp 2 amp=0.5
+$PY code/run_ct.py $OUT/ct/ct one 3 amp=0.5 && $PY code/run_ct.py $OUT/ct/ct gp 3 amp=0.5
+$PY code/run_ct.py $OUT/ct/ct one 4 amp=0.5 && $PY code/run_ct.py $OUT/ct/ct gp 4 amp=0.5
+$PY code/run_ct.py $OUT/ct/ct one 5 amp=0.5 && $PY code/run_ct.py $OUT/ct/ct gp 5 amp=0.5
+$PY code/run_ct.py $OUT/ct/ct one 6 amp=0.5 && $PY code/run_ct.py $OUT/ct/ct gp 6 amp=0.5
+$PY code/run_ct.py $OUT/ct/ct one 7 amp=0.5 && $PY code/run_ct.py $OUT/ct/ct gp 7 amp=0.5
+$PY code/run_ct.py $OUT/ct/ct one 8 amp=0.5 && $PY code/run_ct.py $OUT/ct/ct gp 8 amp=0.5
+$PY code/run_ct.py $OUT/ct/ct one 9 amp=0.5 && $PY code/run_ct.py $OUT/ct/ct gp 9 amp=0.5
+$PY code/run_ct.py $OUT/ct/ct one 0 amp=0.3 && $PY code/run_ct.py $OUT/ct/ct gp 0 amp=0.3
+$PY code/run_ct.py $OUT/ct/ct one 1 amp=0.3 && $PY code/run_ct.py $OUT/ct/ct gp 1 amp=0.3
+$PY code/run_ct.py $OUT/ct/ct one 2 amp=0.3 && $PY code/run_ct.py $OUT/ct/ct gp 2 amp=0.3
+$PY code/run_ct.py $OUT/ct/ct one 3 amp=0.3 && $PY code/run_ct.py $OUT/ct/ct gp 3 amp=0.3
+$PY code/run_ct.py $OUT/ct/ct one 4 amp=0.3 && $PY code/run_ct.py $OUT/ct/ct gp 4 amp=0.3
+$PY code/run_ct.py $OUT/ct/ct one 5 amp=0.3 && $PY code/run_ct.py $OUT/ct/ct gp 5 amp=0.3
+$PY code/run_ct.py $OUT/ct/ct one 6 amp=0.3 && $PY code/run_ct.py $OUT/ct/ct gp 6 amp=0.3
+$PY code/run_ct.py $OUT/ct/ct one 7 amp=0.3 && $PY code/run_ct.py $OUT/ct/ct gp 7 amp=0.3
+$PY code/run_ct.py $OUT/ct/ct one 8 amp=0.3 && $PY code/run_ct.py $OUT/ct/ct gp 8 amp=0.3
+$PY code/run_ct.py $OUT/ct/ct one 9 amp=0.3 && $PY code/run_ct.py $OUT/ct/ct gp 9 amp=0.3
+$PY code/run_ct.py $OUT/ct/ct one 0 amp=0.9 && $PY code/run_ct.py $OUT/ct/ct gp 0 amp=0.9
+$PY code/run_ct.py $OUT/ct/ct one 1 amp=0.9 && $PY code/run_ct.py $OUT/ct/ct gp 1 amp=0.9
+$PY code/run_ct.py $OUT/ct/ct one 2 amp=0.9 && $PY code/run_ct.py $OUT/ct/ct gp 2 amp=0.9
+$PY code/run_ct.py $OUT/ct/ct one 3 amp=0.9 && $PY code/run_ct.py $OUT/ct/ct gp 3 amp=0.9
+$PY code/run_ct.py $OUT/ct/ct one 4 amp=0.9 && $PY code/run_ct.py $OUT/ct/ct gp 4 amp=0.9
+$PY code/run_ct.py $OUT/ct/ct one 5 amp=0.9 && $PY code/run_ct.py $OUT/ct/ct gp 5 amp=0.9
+$PY code/run_ct.py $OUT/ct/ct one 6 amp=0.9 && $PY code/run_ct.py $OUT/ct/ct gp 6 amp=0.9
+$PY code/run_ct.py $OUT/ct/ct one 7 amp=0.9 && $PY code/run_ct.py $OUT/ct/ct gp 7 amp=0.9
+$PY code/run_ct.py $OUT/ct/ct one 8 amp=0.9 && $PY code/run_ct.py $OUT/ct/ct gp 8 amp=0.9
+$PY code/run_ct.py $OUT/ct/ct one 9 amp=0.9 && $PY code/run_ct.py $OUT/ct/ct gp 9 amp=0.9
+$PY code/run_ct.py $OUT/ct/ct one 0 amp=0 && $PY code/run_ct.py $OUT/ct/ct gp 0 amp=0
+$PY code/run_ct.py $OUT/ct/ct one 1 amp=0 && $PY code/run_ct.py $OUT/ct/ct gp 1 amp=0
+$PY code/run_ct.py $OUT/ct/ct one 2 amp=0 && $PY code/run_ct.py $OUT/ct/ct gp 2 amp=0
+$PY code/run_ct.py $OUT/ct/ct one 3 amp=0 && $PY code/run_ct.py $OUT/ct/ct gp 3 amp=0
+$PY code/run_ct.py $OUT/ct/ct one 4 amp=0 && $PY code/run_ct.py $OUT/ct/ct gp 4 amp=0
+$PY code/run_ct.py $OUT/ct/ct one 5 amp=0 && $PY code/run_ct.py $OUT/ct/ct gp 5 amp=0
+$PY code/run_ct.py $OUT/ct/ct one 6 amp=0 && $PY code/run_ct.py $OUT/ct/ct gp 6 amp=0
+$PY code/run_ct.py $OUT/ct/ct one 7 amp=0 && $PY code/run_ct.py $OUT/ct/ct gp 7 amp=0
+$PY code/run_ct.py $OUT/ct/ct one 8 amp=0 && $PY code/run_ct.py $OUT/ct/ct gp 8 amp=0
+$PY code/run_ct.py $OUT/ct/ct one 9 amp=0 && $PY code/run_ct.py $OUT/ct/ct gp 9 amp=0
+$PY code/ct_sensitivity.py $OUT/sens base 0
+$PY code/ct_sensitivity.py $OUT/sens base 1
+$PY code/ct_sensitivity.py $OUT/sens base 2
+$PY code/ct_sensitivity.py $OUT/sens base 3
+$PY code/ct_sensitivity.py $OUT/sens base 4
+$PY code/ct_sensitivity.py $OUT/sens base 5
+$PY code/ct_sensitivity.py $OUT/sens base 6
+$PY code/ct_sensitivity.py $OUT/sens base 7
+$PY code/ct_sensitivity.py $OUT/sens base 8
+$PY code/ct_sensitivity.py $OUT/sens base 9
+$PY code/ct_sensitivity.py $OUT/sens NE100 0
+$PY code/ct_sensitivity.py $OUT/sens NE100 1
+$PY code/ct_sensitivity.py $OUT/sens NE100 2
+$PY code/ct_sensitivity.py $OUT/sens NE100 3
+$PY code/ct_sensitivity.py $OUT/sens NE100 4
+$PY code/ct_sensitivity.py $OUT/sens NE100 5
+$PY code/ct_sensitivity.py $OUT/sens NE100 6
+$PY code/ct_sensitivity.py $OUT/sens NE100 7
+$PY code/ct_sensitivity.py $OUT/sens NE100 8
+$PY code/ct_sensitivity.py $OUT/sens NE100 9
+$PY code/ct_sensitivity.py $OUT/sens NE1000 0
+$PY code/ct_sensitivity.py $OUT/sens NE1000 1
+$PY code/ct_sensitivity.py $OUT/sens NE1000 2
+$PY code/ct_sensitivity.py $OUT/sens NE1000 3
+$PY code/ct_sensitivity.py $OUT/sens NE1000 4
+$PY code/ct_sensitivity.py $OUT/sens NE1000 5
+$PY code/ct_sensitivity.py $OUT/sens NE1000 6
+$PY code/ct_sensitivity.py $OUT/sens NE1000 7
+$PY code/ct_sensitivity.py $OUT/sens NE1000 8
+$PY code/ct_sensitivity.py $OUT/sens NE1000 9

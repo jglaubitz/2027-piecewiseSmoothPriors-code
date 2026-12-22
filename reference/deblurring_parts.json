@@ -1,0 +1,32 @@
+{
+ "gibbs signal": {
+  "error": 6.761173137965318,
+  "coverage": 1.0,
+  "width": 0.26297491782539717
+ },
+ "gibbs smooth part": {
+  "error": 18.334019091025553,
+  "coverage": 1.0,
+  "width": 0.9047772082325533
+ },
+ "gibbs jump part": {
+  "error": 18.934836133670775,
+  "coverage": 1.0,
+  "width": 0.953309590901335
+ },
+ "horstjoint signal": {
+  "error": 9.188399649466493,
+  "coverage": 0.921875,
+  "width": 0.15633751625282455
+ },
+ "horstjoint smooth part": {
+  "error": 94.74073967266415,
+  "coverage": 0.46875,
+  "width": 0.6919704964166158
+ },
+ "horstjoint jump part": {
+  "error": 91.61426536307613,
+  "coverage": 0.4609375,
+  "width": 0.7107546968036331
+ }
+}

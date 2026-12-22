@@ -1,0 +1,30 @@
+{
+ "edge_threshold": 0.25,
+ "true_edge_pixels": 275,
+ "truth_max": 1.5490807874704833,
+ "proposed": {
+  "sd_median": 0.012389930528037461,
+  "edge_prob_above_0p5": 292,
+  "of_these_true_edge_pixels": 240,
+  "of_these_other_pixels": 52,
+  "true_edge_pixels_at_most_0p5": 35,
+  "edge_prob_below_0p05": 3762,
+  "edge_prob_above_0p95": 243,
+  "mean_min": -0.48604620592517844,
+  "mean_max": 1.5706987447301546,
+  "mean_below_minus_0p1": 4
+ },
+ "horst": {
+  "sd_median": 0.1385190052493036,
+  "edge_prob_above_0p5": 445,
+  "of_these_true_edge_pixels": 180,
+  "of_these_other_pixels": 265,
+  "true_edge_pixels_at_most_0p5": 95,
+  "edge_prob_below_0p05": 2039,
+  "edge_prob_above_0p95": 187,
+  "mean_min": -0.3885680403344333,
+  "mean_max": 1.8569262110935316,
+  "mean_below_minus_0p1": 202
+ },
+ "sd_median_ratio_horst_to_proposed": 11.179966258555343
+}

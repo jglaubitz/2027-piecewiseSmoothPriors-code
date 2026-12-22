@@ -1,0 +1,18 @@
+# Table 2 and Figure 5 (deblurring test, m = 32, first noise realization): four chains per sampler.
+# arguments: OUTPREFIX chain SAMPLER CHAIN SWEEPS TMAX M SEED NSTORE
+$PY code/run_sampling.py $OUT/chains/s chain gibbs 0 133333 1e9 32 0 100000
+$PY code/run_sampling.py $OUT/chains/s chain gibbs 1 133333 1e9 32 0 100000
+$PY code/run_sampling.py $OUT/chains/s chain gibbs 2 133333 1e9 32 0 100000
+$PY code/run_sampling.py $OUT/chains/s chain gibbs 3 133333 1e9 32 0 100000
+$PY code/run_sampling.py $OUT/chains/s chain seq 0 133333 1e9 32 0 100000
+$PY code/run_sampling.py $OUT/chains/s chain seq 1 133333 1e9 32 0 100000
+$PY code/run_sampling.py $OUT/chains/s chain seq 2 133333 1e9 32 0 100000
+$PY code/run_sampling.py $OUT/chains/s chain seq 3 133333 1e9 32 0 100000
+$PY code/run_horst.py $OUT/chains/s chain horstjoint 0 400000 1e9 32 0 50000
+$PY code/run_horst.py $OUT/chains/s chain horstjoint 1 400000 1e9 32 0 50000
+$PY code/run_horst.py $OUT/chains/s chain horstjoint 2 400000 1e9 32 0 50000
+$PY code/run_horst.py $OUT/chains/s chain horstjoint 3 400000 1e9 32 0 50000
+$PY code/run_horst.py $OUT/chains/s chain horst 0 1000000 1e9 32 0 50000
+$PY code/run_horst.py $OUT/chains/s chain horst 1 1000000 1e9 32 0 50000
+$PY code/run_horst.py $OUT/chains/s chain horst 2 1000000 1e9 32 0 50000
+$PY code/run_horst.py $OUT/chains/s chain horst 3 1000000 1e9 32 0 50000

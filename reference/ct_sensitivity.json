@@ -1,0 +1,637 @@
+{
+ "summary": {
+  "NE1000": {
+   "realizations": 10,
+   "proposed": 7.305344920624256,
+   "proposed_min": 6.4988384498046186,
+   "proposed_max": 8.017892155567939,
+   "all_converged": true,
+   "jumps": 9.87292347921794,
+   "proposed_better_than_jumps": 10
+  },
+  "NE100": {
+   "realizations": 10,
+   "proposed": 7.089967009345638,
+   "proposed_min": 6.369741438202096,
+   "proposed_max": 7.811418077175488,
+   "all_converged": true,
+   "jumps": 9.412604646525015,
+   "proposed_better_than_jumps": 10
+  },
+  "base": {
+   "realizations": 10,
+   "proposed": 6.463710411842169,
+   "proposed_min": 5.615868251251469,
+   "proposed_max": 7.160021498224034,
+   "all_converged": true,
+   "jumps": 9.575735769558978,
+   "proposed_better_than_jumps": 10
+  },
+  "ell0p25": {
+   "realizations": 10,
+   "proposed": 8.908189617657724,
+   "proposed_min": 7.105610287857197,
+   "proposed_max": 10.523849510476591,
+   "all_converged": true
+  },
+  "ell1": {
+   "realizations": 10,
+   "proposed": 9.785856465186674,
+   "proposed_min": 9.49312482863911,
+   "proposed_max": 10.0581175943584,
+   "all_converged": true
+  }
+ },
+ "rows": {
+  "NE1000": [
+   {
+    "config": "NE1000",
+    "seed": 0,
+    "NE": 1000.0,
+    "scale": 0.23781541094360914,
+    "amp": 0.5,
+    "proposed": 8.017892155567939,
+    "it": 71,
+    "converged": true,
+    "seconds": 33.49740648269653,
+    "jumps": 9.765468392173739
+   },
+   {
+    "config": "NE1000",
+    "seed": 1,
+    "NE": 1000.0,
+    "scale": 0.2377413083763567,
+    "amp": 0.5,
+    "proposed": 6.974231654686068,
+    "it": 59,
+    "converged": true,
+    "seconds": 32.82544755935669,
+    "jumps": 10.141858488847538
+   },
+   {
+    "config": "NE1000",
+    "seed": 2,
+    "NE": 1000.0,
+    "scale": 0.2377219741171799,
+    "amp": 0.5,
+    "proposed": 6.783739423933081,
+    "it": 40,
+    "converged": true,
+    "seconds": 36.15616154670715,
+    "jumps": 9.912638144685436
+   },
+   {
+    "config": "NE1000",
+    "seed": 3,
+    "NE": 1000.0,
+    "scale": 0.23785456923598502,
+    "amp": 0.5,
+    "proposed": 6.719724076488576,
+    "it": 114,
+    "converged": true,
+    "seconds": 34.30111002922058,
+    "jumps": 9.460147231141747
+   },
+   {
+    "config": "NE1000",
+    "seed": 4,
+    "NE": 1000.0,
+    "scale": 0.2380653162317311,
+    "amp": 0.5,
+    "proposed": 7.746543688349174,
+    "it": 121,
+    "converged": true,
+    "seconds": 25.847394227981567,
+    "jumps": 10.400690448949891
+   },
+   {
+    "config": "NE1000",
+    "seed": 5,
+    "NE": 1000.0,
+    "scale": 0.23764868261644628,
+    "amp": 0.5,
+    "proposed": 6.4988384498046186,
+    "it": 74,
+    "converged": true,
+    "seconds": 24.925054788589478,
+    "jumps": 10.266991497121376
+   },
+   {
+    "config": "NE1000",
+    "seed": 6,
+    "NE": 1000.0,
+    "scale": 0.23782364411460744,
+    "amp": 0.5,
+    "proposed": 8.015005382890534,
+    "it": 275,
+    "converged": true,
+    "seconds": 95.20715928077698,
+    "jumps": 9.454903295826846
+   },
+   {
+    "config": "NE1000",
+    "seed": 7,
+    "NE": 1000.0,
+    "scale": 0.23767673121378405,
+    "amp": 0.5,
+    "proposed": 7.692345827373632,
+    "it": 43,
+    "converged": true,
+    "seconds": 73.51063537597656,
+    "jumps": 10.03492976485226
+   },
+   {
+    "config": "NE1000",
+    "seed": 8,
+    "NE": 1000.0,
+    "scale": 0.23756525807918324,
+    "amp": 0.5,
+    "proposed": 7.753611823928777,
+    "it": 55,
+    "converged": true,
+    "seconds": 67.99161553382874,
+    "jumps": 9.969593527508188
+   },
+   {
+    "config": "NE1000",
+    "seed": 9,
+    "NE": 1000.0,
+    "scale": 0.23780227971657883,
+    "amp": 0.5,
+    "proposed": 6.851516723220161,
+    "it": 53,
+    "converged": true,
+    "seconds": 62.659324645996094,
+    "jumps": 9.322014001072375
+   }
+  ],
+  "NE100": [
+   {
+    "config": "NE100",
+    "seed": 0,
+    "NE": 100.0,
+    "scale": 0.23781541094360914,
+    "amp": 0.5,
+    "proposed": 6.8995176627726735,
+    "it": 34,
+    "converged": true,
+    "seconds": 15.739696025848389,
+    "jumps": 9.754239666487326
+   },
+   {
+    "config": "NE100",
+    "seed": 1,
+    "NE": 100.0,
+    "scale": 0.2377413083763567,
+    "amp": 0.5,
+    "proposed": 6.806897690620215,
+    "it": 166,
+    "converged": true,
+    "seconds": 8.452338933944702,
+    "jumps": 9.90844320556831
+   },
+   {
+    "config": "NE100",
+    "seed": 2,
+    "NE": 100.0,
+    "scale": 0.2377219741171799,
+    "amp": 0.5,
+    "proposed": 6.614989879976703,
+    "it": 46,
+    "converged": true,
+    "seconds": 6.106104850769043,
+    "jumps": 8.597206295083929
+   },
+   {
+    "config": "NE100",
+    "seed": 3,
+    "NE": 100.0,
+    "scale": 0.23785456923598502,
+    "amp": 0.5,
+    "proposed": 6.858219186840187,
+    "it": 52,
+    "converged": true,
+    "seconds": 7.355625629425049,
+    "jumps": 9.714614332881181
+   },
+   {
+    "config": "NE100",
+    "seed": 4,
+    "NE": 100.0,
+    "scale": 0.2380653162317311,
+    "amp": 0.5,
+    "proposed": 6.369741438202096,
+    "it": 34,
+    "converged": true,
+    "seconds": 9.20245623588562,
+    "jumps": 9.186486016167773
+   },
+   {
+    "config": "NE100",
+    "seed": 5,
+    "NE": 100.0,
+    "scale": 0.23764868261644628,
+    "amp": 0.5,
+    "proposed": 7.515101024481036,
+    "it": 37,
+    "converged": true,
+    "seconds": 9.952791213989258,
+    "jumps": 9.650647889949164
+   },
+   {
+    "config": "NE100",
+    "seed": 6,
+    "NE": 100.0,
+    "scale": 0.23782364411460744,
+    "amp": 0.5,
+    "proposed": 7.586630147445352,
+    "it": 113,
+    "converged": true,
+    "seconds": 8.739875078201294,
+    "jumps": 8.948242828871784
+   },
+   {
+    "config": "NE100",
+    "seed": 7,
+    "NE": 100.0,
+    "scale": 0.23767673121378405,
+    "amp": 0.5,
+    "proposed": 7.165048348207489,
+    "it": 41,
+    "converged": true,
+    "seconds": 7.1096765995025635,
+    "jumps": 9.441748964304374
+   },
+   {
+    "config": "NE100",
+    "seed": 8,
+    "NE": 100.0,
+    "scale": 0.23756525807918324,
+    "amp": 0.5,
+    "proposed": 7.811418077175488,
+    "it": 21,
+    "converged": true,
+    "seconds": 8.188664436340332,
+    "jumps": 9.619248016757968
+   },
+   {
+    "config": "NE100",
+    "seed": 9,
+    "NE": 100.0,
+    "scale": 0.23780227971657883,
+    "amp": 0.5,
+    "proposed": 7.272106637735148,
+    "it": 25,
+    "converged": true,
+    "seconds": 15.758228540420532,
+    "jumps": 9.305169249178332
+   }
+  ],
+  "base": [
+   {
+    "config": "base",
+    "seed": 0,
+    "NE": 300.0,
+    "scale": 0.23781541094360914,
+    "amp": 0.5,
+    "proposed": 6.277354052543042,
+    "it": 114,
+    "converged": true,
+    "seconds": 38.33827328681946,
+    "jumps": 11.98033493974116
+   },
+   {
+    "config": "base",
+    "seed": 1,
+    "NE": 300.0,
+    "scale": 0.2377413083763567,
+    "amp": 0.5,
+    "proposed": 7.160021498224034,
+    "it": 49,
+    "converged": true,
+    "seconds": 21.14970374107361,
+    "jumps": 9.674151721734143
+   },
+   {
+    "config": "base",
+    "seed": 2,
+    "NE": 300.0,
+    "scale": 0.2377219741171799,
+    "amp": 0.5,
+    "proposed": 6.159306686129002,
+    "it": 38,
+    "converged": true,
+    "seconds": 38.16112494468689,
+    "jumps": 9.278581866118103
+   },
+   {
+    "config": "base",
+    "seed": 3,
+    "NE": 300.0,
+    "scale": 0.23785456923598502,
+    "amp": 0.5,
+    "proposed": 6.314989732344049,
+    "it": 43,
+    "converged": true,
+    "seconds": 16.0839626789093,
+    "jumps": 9.0540940745967
+   },
+   {
+    "config": "base",
+    "seed": 4,
+    "NE": 300.0,
+    "scale": 0.2380653162317311,
+    "amp": 0.5,
+    "proposed": 5.615868251251469,
+    "it": 42,
+    "converged": true,
+    "seconds": 6.905437469482422,
+    "jumps": 9.246893067160283
+   },
+   {
+    "config": "base",
+    "seed": 5,
+    "NE": 300.0,
+    "scale": 0.23764868261644628,
+    "amp": 0.5,
+    "proposed": 6.494804273668615,
+    "it": 57,
+    "converged": true,
+    "seconds": 23.962791919708252,
+    "jumps": 9.340690463688606
+   },
+   {
+    "config": "base",
+    "seed": 6,
+    "NE": 300.0,
+    "scale": 0.23782364411460744,
+    "amp": 0.5,
+    "proposed": 6.624894694457702,
+    "it": 46,
+    "converged": true,
+    "seconds": 17.289215564727783,
+    "jumps": 9.088248798325237
+   },
+   {
+    "config": "base",
+    "seed": 7,
+    "NE": 300.0,
+    "scale": 0.23767673121378405,
+    "amp": 0.5,
+    "proposed": 6.753391850321204,
+    "it": 72,
+    "converged": true,
+    "seconds": 16.465787887573242,
+    "jumps": 9.603618822449244
+   },
+   {
+    "config": "base",
+    "seed": 8,
+    "NE": 300.0,
+    "scale": 0.23756525807918324,
+    "amp": 0.5,
+    "proposed": 6.667099680562154,
+    "it": 63,
+    "converged": true,
+    "seconds": 19.10441565513611,
+    "jumps": 8.868479063082393
+   },
+   {
+    "config": "base",
+    "seed": 9,
+    "NE": 300.0,
+    "scale": 0.23780227971657883,
+    "amp": 0.5,
+    "proposed": 6.569373398920433,
+    "it": 85,
+    "converged": true,
+    "seconds": 19.905505418777466,
+    "jumps": 9.62226487869391
+   }
+  ],
+  "ell0p25": [
+   {
+    "config": "ell0p25",
+    "seed": 0,
+    "NE": 300.0,
+    "scale": 0.23781541094360914,
+    "amp": 0.5,
+    "proposed": 8.42275991993105,
+    "it": 38,
+    "converged": true,
+    "seconds": 63.872113943099976
+   },
+   {
+    "config": "ell0p25",
+    "seed": 1,
+    "NE": 300.0,
+    "scale": 0.2377413083763567,
+    "amp": 0.5,
+    "proposed": 8.377818684795631,
+    "it": 38,
+    "converged": true,
+    "seconds": 60.821614027023315
+   },
+   {
+    "config": "ell0p25",
+    "seed": 2,
+    "NE": 300.0,
+    "scale": 0.2377219741171799,
+    "amp": 0.5,
+    "proposed": 9.089241807471272,
+    "it": 46,
+    "converged": true,
+    "seconds": 70.25580787658691
+   },
+   {
+    "config": "ell0p25",
+    "seed": 3,
+    "NE": 300.0,
+    "scale": 0.23785456923598502,
+    "amp": 0.5,
+    "proposed": 7.105610287857197,
+    "it": 34,
+    "converged": true,
+    "seconds": 62.66665601730347
+   },
+   {
+    "config": "ell0p25",
+    "seed": 4,
+    "NE": 300.0,
+    "scale": 0.2380653162317311,
+    "amp": 0.5,
+    "proposed": 10.523849510476591,
+    "it": 32,
+    "converged": true,
+    "seconds": 59.80346202850342
+   },
+   {
+    "config": "ell0p25",
+    "seed": 5,
+    "NE": 300.0,
+    "scale": 0.23764868261644628,
+    "amp": 0.5,
+    "proposed": 9.402722626651704,
+    "it": 35,
+    "converged": true,
+    "seconds": 67.4990701675415
+   },
+   {
+    "config": "ell0p25",
+    "seed": 6,
+    "NE": 300.0,
+    "scale": 0.23782364411460744,
+    "amp": 0.5,
+    "proposed": 9.232540730308116,
+    "it": 46,
+    "converged": true,
+    "seconds": 62.604679584503174
+   },
+   {
+    "config": "ell0p25",
+    "seed": 7,
+    "NE": 300.0,
+    "scale": 0.23767673121378405,
+    "amp": 0.5,
+    "proposed": 9.659166634146823,
+    "it": 61,
+    "converged": true,
+    "seconds": 67.24061751365662
+   },
+   {
+    "config": "ell0p25",
+    "seed": 8,
+    "NE": 300.0,
+    "scale": 0.23756525807918324,
+    "amp": 0.5,
+    "proposed": 9.05525974461412,
+    "it": 84,
+    "converged": true,
+    "seconds": 76.77385663986206
+   },
+   {
+    "config": "ell0p25",
+    "seed": 9,
+    "NE": 300.0,
+    "scale": 0.23780227971657883,
+    "amp": 0.5,
+    "proposed": 8.212926230324742,
+    "it": 31,
+    "converged": true,
+    "seconds": 56.57924747467041
+   }
+  ],
+  "ell1": [
+   {
+    "config": "ell1",
+    "seed": 0,
+    "NE": 300.0,
+    "scale": 0.23781541094360914,
+    "amp": 0.5,
+    "proposed": 10.0581175943584,
+    "it": 123,
+    "converged": true,
+    "seconds": 52.801842212677
+   },
+   {
+    "config": "ell1",
+    "seed": 1,
+    "NE": 300.0,
+    "scale": 0.2377413083763567,
+    "amp": 0.5,
+    "proposed": 9.95791629808462,
+    "it": 102,
+    "converged": true,
+    "seconds": 42.40970587730408
+   },
+   {
+    "config": "ell1",
+    "seed": 2,
+    "NE": 300.0,
+    "scale": 0.2377219741171799,
+    "amp": 0.5,
+    "proposed": 9.610936417501962,
+    "it": 33,
+    "converged": true,
+    "seconds": 32.65202736854553
+   },
+   {
+    "config": "ell1",
+    "seed": 3,
+    "NE": 300.0,
+    "scale": 0.23785456923598502,
+    "amp": 0.5,
+    "proposed": 9.693003826886578,
+    "it": 105,
+    "converged": true,
+    "seconds": 35.57954168319702
+   },
+   {
+    "config": "ell1",
+    "seed": 4,
+    "NE": 300.0,
+    "scale": 0.2380653162317311,
+    "amp": 0.5,
+    "proposed": 9.935691054802435,
+    "it": 67,
+    "converged": true,
+    "seconds": 14.409438848495483
+   },
+   {
+    "config": "ell1",
+    "seed": 5,
+    "NE": 300.0,
+    "scale": 0.23764868261644628,
+    "amp": 0.5,
+    "proposed": 9.91012041104479,
+    "it": 70,
+    "converged": true,
+    "seconds": 14.354390859603882
+   },
+   {
+    "config": "ell1",
+    "seed": 6,
+    "NE": 300.0,
+    "scale": 0.23782364411460744,
+    "amp": 0.5,
+    "proposed": 9.650791818199737,
+    "it": 103,
+    "converged": true,
+    "seconds": 19.614511966705322
+   },
+   {
+    "config": "ell1",
+    "seed": 7,
+    "NE": 300.0,
+    "scale": 0.23767673121378405,
+    "amp": 0.5,
+    "proposed": 9.730200358205119,
+    "it": 88,
+    "converged": true,
+    "seconds": 14.546601057052612
+   },
+   {
+    "config": "ell1",
+    "seed": 8,
+    "NE": 300.0,
+    "scale": 0.23756525807918324,
+    "amp": 0.5,
+    "proposed": 9.49312482863911,
+    "it": 93,
+    "converged": true,
+    "seconds": 25.669206142425537
+   },
+   {
+    "config": "ell1",
+    "seed": 9,
+    "NE": 300.0,
+    "scale": 0.23780227971657883,
+    "amp": 0.5,
+    "proposed": 9.818662044143984,
+    "it": 160,
+    "converged": true,
+    "seconds": 39.56051969528198
+   }
+  ]
+ }
+}

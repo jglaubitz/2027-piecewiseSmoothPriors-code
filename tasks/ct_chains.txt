@@ -1,0 +1,5 @@
+# Section 7.2 and Figure 7 (top): Gibbs sampler for the proposed prior, four chains of 40000 sweeps (resumable).
+$PY code/run_ct.py $OUT/chains/pl chain 0 40000
+$PY code/run_ct.py $OUT/chains/pl chain 1 40000
+$PY code/run_ct.py $OUT/chains/pl chain 2 40000
+$PY code/run_ct.py $OUT/chains/pl chain 3 40000

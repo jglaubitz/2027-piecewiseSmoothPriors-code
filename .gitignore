@@ -1,0 +1,8 @@
+# output of reproduce.sh (chains are large)
+out/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+hpc/logs/
